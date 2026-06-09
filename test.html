@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IQ Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <div class="progress">
+            <span id="progressBar"></span>
+        </div>
+
+        <h2 id="questionCounter"></h2>
+        <p id="questionText"></p>
+
+        <div class="answers" id="answers"></div>
+
+        <div class="nav">
+            <button class="secondary" onclick="prevQuestion()">Back</button>
+            <button onclick="nextQuestion()">Next</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
